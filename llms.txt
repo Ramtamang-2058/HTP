@@ -1,0 +1,30 @@
+# High Tech Pioneer Nepal
+
+> Nepal's first commercial computer hardware company, founded in 1984 in Dillibazar, Kathmandu. Home of the first Devanagari computer (1983), Nepal's first supercomputer (2006), and today Kancha, an AI humanoid robot.
+
+## Key facts
+
+- Founded: 1984, Dillibazar, Kathmandu, Nepal.
+- Founder: Muni Bahadur Sakya, born 1942 in Patan.
+- 1979: Nepal's first microcomputer, assembled from parts sourced across three countries.
+- December 1983: first computer able to read and display Devanagari script.
+- 1995: Nepal's first commercial computer-card manufacturer.
+- 17 May 2006: Nepal's first supercomputer, a sixteen-node OpenMosix/OSCAR cluster.
+- Today: Kancha, a voice-controlled InMoov humanoid robot running version 6 of its upgrade, and an AI wheeled robot.
+- Open roles: robotics and AI research, business strategy and partnerships, research student workspace, prototype-to-paper track.
+- Visits: Nepal's first open lab museum — Kancha, AI robots, Devanagari computing and the supercomputer archive.
+- Languages: mixed Nepali/English default; full English version under /en/.
+- Contact: info@hightechpioneer.com.np, +977-1-4770284.
+
+## Pages
+
+- [Home](https://ramtamang-2058.github.io/HTP/): company overview, current robots, workshop stories.
+- [Kancha](https://ramtamang-2058.github.io/HTP/robotics/kancha/): how the humanoid robot hears, reasons, sees and moves.
+- [History & People](https://ramtamang-2058.github.io/HTP/about/): founder biography, full timeline and team.
+- [Research](https://ramtamang-2058.github.io/HTP/research/): verifiable papers and notes by team members.
+- [Open roles & workspace](https://ramtamang-2058.github.io/HTP/opportunities/): IT research, business strategy, student ideas, paper guidance and funding readiness.
+- [Contact](https://ramtamang-2058.github.io/HTP/contact/): address, phones, email, visits and internships.
+- [Kancha media](https://ramtamang-2058.github.io/HTP/share/kancha-media/): video and build photos.
+- [English edition](https://ramtamang-2058.github.io/HTP/en/): complete English version of the site.
+
+Last reviewed: 2026-12-15.

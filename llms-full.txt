@@ -1,0 +1,76 @@
+# High Tech Pioneer Nepal
+
+> Nepal's first commercial computer hardware company, founded in 1984 in Dillibazar, Kathmandu. Home of the first Devanagari computer (1983), Nepal's first supercomputer (2006), and today Kancha, an AI humanoid robot.
+
+## Key facts
+
+- Founded: 1984, Dillibazar, Kathmandu, Nepal.
+- Founder: Muni Bahadur Sakya, born 1942 in Patan.
+- 1979: Nepal's first microcomputer, assembled from parts sourced across three countries.
+- December 1983: first computer able to read and display Devanagari script.
+- 1995: Nepal's first commercial computer-card manufacturer.
+- 17 May 2006: Nepal's first supercomputer, a sixteen-node OpenMosix/OSCAR cluster.
+- Today: Kancha, a voice-controlled InMoov humanoid robot running version 6 of its upgrade, and an AI wheeled robot.
+- Open roles: robotics and AI research, business strategy and partnerships, research student workspace, prototype-to-paper track.
+- Visits: Nepal's first open lab museum — Kancha, AI robots, Devanagari computing and the supercomputer archive.
+- Languages: mixed Nepali/English default; full English version under /en/.
+- Contact: info@hightechpioneer.com.np, +977-1-4770284.
+
+## Pages
+
+- [Home](https://ramtamang-2058.github.io/HTP/): company overview, current robots, workshop stories.
+- [Kancha](https://ramtamang-2058.github.io/HTP/robotics/kancha/): how the humanoid robot hears, reasons, sees and moves.
+- [History & People](https://ramtamang-2058.github.io/HTP/about/): founder biography, full timeline and team.
+- [Research](https://ramtamang-2058.github.io/HTP/research/): verifiable papers and notes by team members.
+- [Open roles & workspace](https://ramtamang-2058.github.io/HTP/opportunities/): IT research, business strategy, student ideas, paper guidance and funding readiness.
+- [Contact](https://ramtamang-2058.github.io/HTP/contact/): address, phones, email, visits and internships.
+- [Kancha media](https://ramtamang-2058.github.io/HTP/share/kancha-media/): video and build photos.
+- [English edition](https://ramtamang-2058.github.io/HTP/en/): complete English version of the site.
+
+Last reviewed: 2026-12-15.
+
+## Timeline
+
+- 1962 — Radio engineering, Calcutta: Muni Bahadur Sakya completes a diploma in radio engineering in Calcutta, India, and joins Radio Nepal as a technician on his return — repairing and running the country's broadcasting hardware.
+- 1970 — Computer engineering, United Kingdom: Awarded a British Council scholarship, Sakya studies electronics and computer engineering in England. He is offered engineering work there — and turns it down to return home.
+- 1973–79 — Mainframes and microprocessors, France: On French government training he works with mainframe computers, building microprocessor-based controllers and video cards — the exact skills that will soon be carried back to Kathmandu.
+- 1979 — Nepal's first microcomputer: From parts gathered across three countries — an SC/MP microprocessor, a Russian television for a monitor, a hand-built power supply and video card — Sakya assembles Nepal's first microcomputer. Demonstrated at the South Asian Regional Conference on Computers in Kathmandu, it is covered by The Rising Nepal and Xinhua; the wire story is republished across 88 countries. Parts sourced from around the world earn it a nickname: the "UN computer".
+- 1981 — Floppy-disk controllers, Minnesota: Sakya works at MTS Systems Corporation in the USA on floppy disk controller development — pushing toward 900 KB disks when 80 KB was standard — and visits Silicon Valley to see IBM's first hard-drive PC in production.
+- Dec 1983 — The computer learns Nepali: Returning home with sixteen boxes of components, Sakya demonstrates the first computer able to read and display Devanagari script on a CP/M machine — the national anthem, श्रीमान् गम्भीर, rendered in Nepali. A seven-day exhibition at Tri-Chandra College follows, Gorkhapatra prints the story, and he receives a national Science Award for the achievement.
+- 1984 — High Tech Pioneer Pvt. Ltd. founded: Sakya establishes High Tech Pioneer Pvt. Ltd. in Dillibazar, Kathmandu — Nepal's first commercial computer hardware company, registered while the country was still the Kingdom of Nepal under the Panchayat system.
+- 1985 — Krishi Bikas Bank goes Devanagari: Krishi Bikas Bank — the Agriculture Development Bank — commissions nineteen computers, one per branch, running Sakya's Devanagari system and entering customer names in Nepali. Government offices follow.
+- 1995 — Sun Moon Computer Industry: Sakya opens Sun Moon Computer Industry, the first Nepalese company to manufacture computer cards commercially — an early bid at hardware sovereignty against full import dependency.
+- 2004–05 — The Munis Robot speaks Nepali: A home-grown robot that speaks Nepali and senses obstacles through ultrasonic, infrared and mechanical whisker sensors — years before robotics was a topic in the domestic press.
+- 2005 — RONAST science award: The Royal Nepal Academy of Science and Technology felicitates Sakya as an A-class scientist in information technology for sustained contribution to Nepali science.
+- 17 May 2006 — Nepal's first supercomputer: A sixteen-node cluster running open-source software (OpenMosix and OSCAR) is publicly demonstrated in Kathmandu — the country's first supercomputer, built from commodity machines for weather, financial and research computing.
+- 2010s — Green computers for telemedicine: Low-power "green computers" drawing roughly 35 watts — a fraction of a desktop — are built with doctors for telemedicine clinics in Jajarkot, Kalikot, Bajura and Dhading, bringing specialist care to districts far from Kathmandu.
+- 2000s–today — Networking hardware for ISPs: Alongside the lab work, the company becomes a supplier of Buffalo routers and other core networking equipment to internet service providers across Nepal — keeping the country's connections running has quietly funded four decades of experimentation.
+- 2012 — ICT Business Excellence Award: The Computer Association of Nepal (CAN) Federation honours Muni Bahadur Sakya with its ICT Business Excellence Award for ushering information technology into Nepal.
+- 2016 — ICT Pioneer Award: Lifetime-contribution honour: the ICT Award committee recognises Sakya as the pioneer who "set a new precedent by demonstrating to everyone that it was possible for computers to be built in Nepal".
+- 2020s — Humanoid robotics and applied AI: The lab enters its fifth decade building an InMoov humanoid robot and an AI wheeled robot on embedded edge-AI hardware — speech recognition, vision and language models engineered around Nepali users — carrying four decades of Devanagari computing into the age of machine learning.
+
+## Team
+
+- Muni Bahadur Sakya — Founder & CEO: Born 1942 in Patan. Built Nepal's first microcomputer (1979), taught computers to read Nepali (1983), founded the country's first commercial computer hardware company (1984) and its first computer-card manufacturer (1995), and demonstrated Nepal's first supercomputer (2006). Honoured by RONAST (2005), the CAN Federation (2012) and the ICT Pioneer Award (2016). Still at the bench, five decades on.
+- Ram Kumar Tamang — Software Lead — Robotics: Backend engineer specialising in Python, Django and FastAPI. Leads software for the HTP humanoid robot — Whisper speech recognition, vision-language scene understanding, face recognition and the master control pipeline on embedded hardware. By day he builds Nepal's national weather forecast and flood early-warning platforms at NAXA Pvt. Ltd.
+- Subash Sigdel — Robotics & AI Researcher: Researcher in reinforcement learning and computer vision at NAAMII's A² Lab. Co-author of "Segment Anything but Farms" (WACV 2026 Workshop on Geospatial Computer Vision). At HTP he works on grounding vision-language models in physical robot action — teaching the machine to point at what it sees — alongside the 3D-printing pipeline and mechanical assembly.
+- Bikash Tamang — Lab Assistant: Keeps the lab running day to day: 3D-print part finishing, servo wiring and calibration, sensor mounting and test support across the humanoid and wheeled robot builds.
+
+## Publications
+
+- Segment Anything but Farms: Comparing Segmentation Paradigms for Rural UAV Captured Ultra-High-Resolution Imagery (WACV 2026 Workshop on Geospatial Computer Vision (GeoCV), 2026-02-01). Authors: Snehalraj Chugh, Dharmendra Singh Chaudhary, Subash Sigdel, Shubham Thapa, Lalit BC, Nishan Ghimire, Bipendra Basnyat, Nirmalya Roy. https://openaccess.thecvf.com/content/WACV2026W/GeoCV/papers/Chugh_Segment_Anything_but_Farms_Comparing_Segmentation_Paradigms_for_Rural_UAV_WACVW_2026_paper.pdf
+- Classification in Machine Learning (Independent research note, 2022-04-05). Authors: Subash Sigdel. https://subashsigdel.com.np/Re/research.html
+
+## Open roles & workspace
+
+- Robotics & AI research: Work inside the live robot build — speech, vision, LLM reasoning, embedded control or mechanical assembly. This is hands-on lab work, not a detached internship. Skills: Python · OpenCV / PyTorch · ROS 2 · Jetson Nano · ESP32 · 3D printing
+- Business strategy & partnerships: Help turn forty years of prototypes into programs: research proposals, funding maps, university and industry partnerships, product strategy and public storytelling. Skills: Proposals · Funding research · Partnerships · Product strategy · Outreach
+- Research student workspace: Bring your own idea — even a rough one. We give you a bench, a mentor, access to the robot builds and a path from experiment to paper. Skills: Computer vision · ML · Speech · Embedded systems · Human-robot interaction
+- Prototype-to-paper track: Students and working professionals can build together here. We help shape the question, design the experiment, write the paper and prepare the idea for funding conversations. Skills: Experiment design · Datasets · Writing · Review · Funding readiness
+- Q: Who can join High Tech Pioneer? A: Students, researchers, engineers, designers and business-minded builders. Open roles and workspace places are agreed by conversation — send a short note about who you are and what you want to build.
+- Q: Do I need IT knowledge? A: For robotics, AI and research workspace roles, working knowledge of Python, computer vision, machine learning or embedded systems helps. For strategy and partnership roles, research writing and funding understanding matter more.
+- Q: Can I bring my own research idea? A: Yes. The research student workspace exists for ideas brought in by students and professionals. Bring a rough proposal; we help turn it into an experiment and a paper.
+- Q: Will you help publish a paper? A: Yes. We guide experiment design, datasets, figures, writing, review and submission. Authorship follows the actual contribution of each person.
+- Q: Is funding guaranteed? A: No. We help make an idea funding-ready — clear problem, prototype, evidence and team — and introduce it to partners. Funding depends on the reviewers and programs involved.
+- Q: Can professionals work with the lab? A: Yes. Working professionals, independent builders and small teams are welcome to collaborate on projects that can also become publishable work.
+- Q: Can I visit the museum? A: Yes. For the first time in Nepal, we are opening the lab to everyone: Kancha, the AI wheeled robot, the Devanagari computer story, the supercomputer archive and working hardware from four decades. Call or email before you come.

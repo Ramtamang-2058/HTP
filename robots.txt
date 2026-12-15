@@ -16,4 +16,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://ramtamang-2058.github.io/HTP/sitemap.xml
+Sitemap: https://hightechpioneer.com.np/sitemap.xml

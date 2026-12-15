@@ -25,7 +25,7 @@ jobs:
       - name: Stage static site
         run: |
           mkdir -p pages
-          cp index.html 404.html sitemap.xml robots.txt llms.txt llms-full.txt .nojekyll pages/
+          cp index.html 404.html sitemap.xml robots.txt llms.txt llms-full.txt CNAME .nojekyll pages/
           cp -R about contact en opportunities research robotics share static pages/
       - uses: actions/upload-pages-artifact@v3
         with:

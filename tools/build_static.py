@@ -5,7 +5,7 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-BASE_URL = "https://ramtamang-2058.github.io/HTP"
+BASE_URL = "https://hightechpioneer.com.np"
 SITE_NAME = "High Tech Pioneer Nepal"
 DEFAULT_DESCRIPTION = "Nepal's first commercial computer hardware company, established 1984 in Kathmandu. First Devanagari computer, first supercomputer, and today Kancha, an AI humanoid robot."
 LAST_MODIFIED = "2026-12-15T00:00:00Z"

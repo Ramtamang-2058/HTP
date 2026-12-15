@@ -18,14 +18,14 @@
 
 ## Pages
 
-- [Home](https://ramtamang-2058.github.io/HTP/): company overview, current robots, workshop stories.
-- [Kancha](https://ramtamang-2058.github.io/HTP/robotics/kancha/): how the humanoid robot hears, reasons, sees and moves.
-- [History & People](https://ramtamang-2058.github.io/HTP/about/): founder biography, full timeline and team.
-- [Research](https://ramtamang-2058.github.io/HTP/research/): verifiable papers and notes by team members.
-- [Open roles & workspace](https://ramtamang-2058.github.io/HTP/opportunities/): IT research, business strategy, student ideas, paper guidance and funding readiness.
-- [Contact](https://ramtamang-2058.github.io/HTP/contact/): address, phones, email, visits and internships.
-- [Kancha media](https://ramtamang-2058.github.io/HTP/share/kancha-media/): video and build photos.
-- [English edition](https://ramtamang-2058.github.io/HTP/en/): complete English version of the site.
+- [Home](https://hightechpioneer.com.np/): company overview, current robots, workshop stories.
+- [Kancha](https://hightechpioneer.com.np/robotics/kancha/): how the humanoid robot hears, reasons, sees and moves.
+- [History & People](https://hightechpioneer.com.np/about/): founder biography, full timeline and team.
+- [Research](https://hightechpioneer.com.np/research/): verifiable papers and notes by team members.
+- [Open roles & workspace](https://hightechpioneer.com.np/opportunities/): IT research, business strategy, student ideas, paper guidance and funding readiness.
+- [Contact](https://hightechpioneer.com.np/contact/): address, phones, email, visits and internships.
+- [Kancha media](https://hightechpioneer.com.np/share/kancha-media/): video and build photos.
+- [English edition](https://hightechpioneer.com.np/en/): complete English version of the site.
 
 Last reviewed: 2026-12-15.
 

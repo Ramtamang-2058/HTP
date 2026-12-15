@@ -15,6 +15,7 @@
 - Visits: Nepal's first open lab museum — Kancha, AI robots, Devanagari computing and the supercomputer archive.
 - Languages: mixed Nepali/English default; full English version under /en/.
 - Contact: info@hightechpioneer.com.np, +977-1-4770284.
+- Lab map: https://maps.app.goo.gl/BYCDyJBQGcKWnS626.
 
 ## Pages
 
@@ -73,4 +74,4 @@ Last reviewed: 2026-12-15.
 - Q: Will you help publish a paper? A: Yes. We guide experiment design, datasets, figures, writing, review and submission. Authorship follows the actual contribution of each person.
 - Q: Is funding guaranteed? A: No. We help make an idea funding-ready — clear problem, prototype, evidence and team — and introduce it to partners. Funding depends on the reviewers and programs involved.
 - Q: Can professionals work with the lab? A: Yes. Working professionals, independent builders and small teams are welcome to collaborate on projects that can also become publishable work.
-- Q: Can I visit the museum? A: Yes. For the first time in Nepal, we are opening the lab to everyone: Kancha, the AI wheeled robot, the Devanagari computer story, the supercomputer archive and working hardware from four decades. Call or email before you come.
+- Q: Can I visit the museum? A: Yes. For the first time in Nepal, we are opening the lab to everyone: Kancha, the AI wheeled robot, the Devanagari computer story, the supercomputer archive and working hardware from four decades. Call or email before you come. Directions: https://maps.app.goo.gl/BYCDyJBQGcKWnS626.

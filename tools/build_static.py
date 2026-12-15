@@ -6,6 +6,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE_URL = "https://hightechpioneer.com.np"
+MAP_URL = "https://maps.app.goo.gl/BYCDyJBQGcKWnS626"
 SITE_NAME = "High Tech Pioneer Nepal"
 DEFAULT_DESCRIPTION = "Nepal's first commercial computer hardware company, established 1984 in Kathmandu. First Devanagari computer, first supercomputer, and today Kancha, an AI humanoid robot."
 LAST_MODIFIED = "2026-12-15T00:00:00Z"
@@ -239,7 +240,7 @@ FAQ = [
     ),
     (
         "Can visitors come to the lab?",
-        "Yes. The lab is in Dillibazar, Kathmandu. Students, engineers and researchers are welcome; call +977-1-4770284 or email info@hightechpioneer.com.np before visiting.",
+        f"Yes. The lab is in Dillibazar, Kathmandu. Students, engineers and researchers are welcome; call +977-1-4770284 or email info@hightechpioneer.com.np before visiting. Directions: {MAP_URL}.",
     ),
 ]
 
@@ -376,7 +377,7 @@ OPPORTUNITY_FAQ = [
     ("Will you help publish a paper?", "Yes. We guide experiment design, datasets, figures, writing, review and submission. Authorship follows the actual contribution of each person."),
     ("Is funding guaranteed?", "No. We help make an idea funding-ready — clear problem, prototype, evidence and team — and introduce it to partners. Funding depends on the reviewers and programs involved."),
     ("Can professionals work with the lab?", "Yes. Working professionals, independent builders and small teams are welcome to collaborate on projects that can also become publishable work."),
-    ("Can I visit the museum?", "Yes. For the first time in Nepal, we are opening the lab to everyone: Kancha, the AI wheeled robot, the Devanagari computer story, the supercomputer archive and working hardware from four decades. Call or email before you come."),
+    ("Can I visit the museum?", f"Yes. For the first time in Nepal, we are opening the lab to everyone: Kancha, the AI wheeled robot, the Devanagari computer story, the supercomputer archive and working hardware from four decades. Call or email before you come. Directions: {MAP_URL}."),
 ]
 
 MUSEUM_ITEMS = [
@@ -457,7 +458,8 @@ def organization_schema() -> dict:
         "name": "High Tech Pioneer (P) Ltd.",
         "alternateName": ["High Tech Pioneer Nepal", "Hi-Tech Pioneer Pvt. Ltd."],
         "foundingDate": "1984",
-        "foundingLocation": {"@type": "Place", "name": "Dillibazar, Kathmandu, Nepal"},
+        "foundingLocation": {"@type": "Place", "name": "Dillibazar, Kathmandu, Nepal", "hasMap": MAP_URL},
+        "location": {"@type": "Place", "name": "High Tech Pioneer Lab", "address": {"@type": "PostalAddress", "streetAddress": "Dillibazar", "addressLocality": "Kathmandu", "addressCountry": "NP"}, "hasMap": MAP_URL},
         "url": BASE_URL,
         "logo": f"{BASE_URL}/static/img/apple-touch-icon.png",
         "image": absolute_image("img/opt/muni_sakya_portrait_900.jpg"),
@@ -734,6 +736,7 @@ def render_page(
     </ul></div>
     <div><h2 class="footer-heading">Visit</h2><ul>
       <li>Dillibazar, Kathmandu, Nepal</li>
+      <li><a href="{e(MAP_URL)}" rel="noopener">Google Maps directions</a></li>
       <li><a href="tel:+97714770284">+977-1-4770284</a></li>
       <li><a href="tel:+97714770472">+977-1-4770472</a></li>
       <li><a href="mailto:info@hightechpioneer.com.np">info@hightechpioneer.com.np</a></li>
@@ -991,7 +994,7 @@ def contact_content(depth: int, language: str = "ne", prefix: str = "") -> str:
 <section class="section"><div class="shell contact-grid">
 <div class="contact-block"><p class="card-label">Address</p><h2>Find the workshop</h2><address>High Tech Pioneer (P) Ltd.<br>Dillibazar, Kathmandu<br>Nepal</address>
 <p class="contact-note">The workshop, the robots and the archive of forty years of machines are all in one place. Call ahead if you want the tour.</p>
-<p><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Dillibazar%2C+Kathmandu%2C+Nepal" rel="noopener">Directions to Dillibazar <span aria-hidden="true">→</span></a></p></div>
+<p><a class="text-link" href="{e(MAP_URL)}" rel="noopener">Directions to the lab <span aria-hidden="true">→</span></a></p></div>
 <div class="contact-block"><p class="card-label">Phone</p><h2>Call the lab</h2><ul class="contact-list">
 <li><a href="tel:+97714770284">+977-1-4770284</a></li>
 <li><a href="tel:+97714770472">+977-1-4770472</a></li>
@@ -1162,7 +1165,8 @@ def llms_txt() -> str:
         "- Open roles: robotics and AI research, business strategy and partnerships, research student workspace, prototype-to-paper track.",
         "- Visits: Nepal's first open lab museum — Kancha, AI robots, Devanagari computing and the supercomputer archive.",
         "- Languages: mixed Nepali/English default; full English version under /en/.",
-        "- Contact: info@hightechpioneer.com.np, +977-1-4770284.",
+        f"- Contact: info@hightechpioneer.com.np, +977-1-4770284.",
+        f"- Lab map: {MAP_URL}.",
         "",
         "## Pages",
         "",

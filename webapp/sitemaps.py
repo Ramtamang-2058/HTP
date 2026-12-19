@@ -10,7 +10,6 @@ class StaticViewSitemap(Sitemap):
         'home': 1.0,
         'kancha': 0.9,
         'about': 0.8,
-        'research': 0.7,
         'contact': 0.6,
     }
 

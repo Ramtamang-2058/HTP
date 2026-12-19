@@ -6,7 +6,7 @@ from django.http import HttpResponse, StreamingHttpResponse, Http404
 from django.shortcuts import render, redirect
 from django.views.decorators.http import require_POST
 
-from .models import ResearchPublication, Story, Milestone, TeamMember, ProductMedia
+from .models import Story, Milestone, TeamMember, ProductMedia
 
 
 # Set MEDIA_PIN in the server environment; the fallback keeps existing setups working.
@@ -24,7 +24,6 @@ def _active_media():
 def home(request):
     context = {
         'stories': _active_stories(),
-        'latest_research': ResearchPublication.objects.filter(is_published=True)[:2],
     }
     return render(request, 'home.html', context)
 
@@ -35,13 +34,6 @@ def about(request):
         'team': TeamMember.objects.filter(is_active=True),
     }
     return render(request, 'about.html', context)
-
-
-def research(request):
-    context = {
-        'publications': ResearchPublication.objects.filter(is_published=True),
-    }
-    return render(request, 'research.html', context)
 
 
 def contact(request):

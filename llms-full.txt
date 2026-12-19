@@ -11,19 +11,18 @@
 - 1995: Nepal's first commercial computer-card manufacturer.
 - 17 May 2006: Nepal's first supercomputer, a sixteen-node OpenMosix/OSCAR cluster.
 - Today: Kancha, a voice-controlled InMoov humanoid robot running version 6 of its upgrade, and an AI wheeled robot.
-- Open roles: robotics and AI research, business strategy and partnerships, research student workspace, prototype-to-paper track.
+- Open roles: robotics and AI research, business strategy and partnerships, research student workspace.
 - Visits: Nepal's first open lab museum — Kancha, AI robots, Devanagari computing and the supercomputer archive.
 - Languages: mixed Nepali/English default; full English version under /en/.
 - Contact: info@hightechpioneer.com.np, +977-1-4770284.
-- Lab map: https://maps.app.goo.gl/BYCDyJBQGcKWnS626.
+- Lab map: https://maps.app.goo.gl/6NWvJ6m27zNd4JTdA.
 
 ## Pages
 
 - [Home](https://hightechpioneer.com.np/): company overview, current robots, workshop stories.
 - [Kancha](https://hightechpioneer.com.np/robotics/kancha/): how the humanoid robot hears, reasons, sees and moves.
 - [History & People](https://hightechpioneer.com.np/about/): founder biography, full timeline and team.
-- [Research](https://hightechpioneer.com.np/research/): verifiable papers and notes by team members.
-- [Open roles & workspace](https://hightechpioneer.com.np/opportunities/): IT research, business strategy, student ideas, paper guidance and funding readiness.
+- [Open roles & workspace](https://hightechpioneer.com.np/opportunities/): IT research, business strategy, student ideas and funding readiness.
 - [Contact](https://hightechpioneer.com.np/contact/): address, phones, email, visits and internships.
 - [Kancha media](https://hightechpioneer.com.np/share/kancha-media/): video and build photos.
 - [English edition](https://hightechpioneer.com.np/en/): complete English version of the site.
@@ -57,21 +56,14 @@ Last reviewed: 2026-12-15.
 - Subash Sigdel — Robotics & AI Researcher: Researcher in reinforcement learning and computer vision at NAAMII's A² Lab. Co-author of "Segment Anything but Farms" (WACV 2026 Workshop on Geospatial Computer Vision). At HTP he works on grounding vision-language models in physical robot action — teaching the machine to point at what it sees — alongside the 3D-printing pipeline and mechanical assembly.
 - Bikash Tamang — Lab Assistant: Keeps the lab running day to day: 3D-print part finishing, servo wiring and calibration, sensor mounting and test support across the humanoid and wheeled robot builds.
 
-## Publications
-
-- Segment Anything but Farms: Comparing Segmentation Paradigms for Rural UAV Captured Ultra-High-Resolution Imagery (WACV 2026 Workshop on Geospatial Computer Vision (GeoCV), 2026-02-01). Authors: Snehalraj Chugh, Dharmendra Singh Chaudhary, Subash Sigdel, Shubham Thapa, Lalit BC, Nishan Ghimire, Bipendra Basnyat, Nirmalya Roy. https://openaccess.thecvf.com/content/WACV2026W/GeoCV/papers/Chugh_Segment_Anything_but_Farms_Comparing_Segmentation_Paradigms_for_Rural_UAV_WACVW_2026_paper.pdf
-- Classification in Machine Learning (Independent research note, 2022-04-05). Authors: Subash Sigdel. https://subashsigdel.com.np/Re/research.html
-
 ## Open roles & workspace
 
 - Robotics & AI research: Work inside the live robot build — speech, vision, LLM reasoning, embedded control or mechanical assembly. This is hands-on lab work, not a detached internship. Skills: Python · OpenCV / PyTorch · ROS 2 · Jetson Nano · ESP32 · 3D printing
 - Business strategy & partnerships: Help turn forty years of prototypes into programs: research proposals, funding maps, university and industry partnerships, product strategy and public storytelling. Skills: Proposals · Funding research · Partnerships · Product strategy · Outreach
-- Research student workspace: Bring your own idea — even a rough one. We give you a bench, a mentor, access to the robot builds and a path from experiment to paper. Skills: Computer vision · ML · Speech · Embedded systems · Human-robot interaction
-- Prototype-to-paper track: Students and working professionals can build together here. We help shape the question, design the experiment, write the paper and prepare the idea for funding conversations. Skills: Experiment design · Datasets · Writing · Review · Funding readiness
+- Research student workspace: Bring your own idea — even a rough one. We give you a bench, a mentor and access to the robot builds. Skills: Computer vision · ML · Speech · Embedded systems · Human-robot interaction
 - Q: Who can join High Tech Pioneer? A: Students, researchers, engineers, designers and business-minded builders. Open roles and workspace places are agreed by conversation — send a short note about who you are and what you want to build.
 - Q: Do I need IT knowledge? A: For robotics, AI and research workspace roles, working knowledge of Python, computer vision, machine learning or embedded systems helps. For strategy and partnership roles, research writing and funding understanding matter more.
-- Q: Can I bring my own research idea? A: Yes. The research student workspace exists for ideas brought in by students and professionals. Bring a rough proposal; we help turn it into an experiment and a paper.
-- Q: Will you help publish a paper? A: Yes. We guide experiment design, datasets, figures, writing, review and submission. Authorship follows the actual contribution of each person.
+- Q: Can I bring my own research idea? A: Yes. The research student workspace exists for ideas brought in by students and professionals. Bring a rough proposal; we help turn it into an experiment.
 - Q: Is funding guaranteed? A: No. We help make an idea funding-ready — clear problem, prototype, evidence and team — and introduce it to partners. Funding depends on the reviewers and programs involved.
-- Q: Can professionals work with the lab? A: Yes. Working professionals, independent builders and small teams are welcome to collaborate on projects that can also become publishable work.
-- Q: Can I visit the museum? A: Yes. For the first time in Nepal, we are opening the lab to everyone: Kancha, the AI wheeled robot, the Devanagari computer story, the supercomputer archive and working hardware from four decades. Call or email before you come. Directions: https://maps.app.goo.gl/BYCDyJBQGcKWnS626.
+- Q: Can professionals work with the lab? A: Yes. Working professionals, independent builders and small teams are welcome to collaborate on projects at the lab.
+- Q: Can I visit the museum? A: Yes. For the first time in Nepal, we are opening the lab to everyone: Kancha, the AI wheeled robot, the Devanagari computer story, the supercomputer archive and working hardware from four decades. Call or email before you come. Directions: https://maps.app.goo.gl/6NWvJ6m27zNd4JTdA.

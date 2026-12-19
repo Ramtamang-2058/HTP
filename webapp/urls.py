@@ -8,7 +8,6 @@ from .sitemaps import sitemaps
 urlpatterns = [
     path('', views.home, name='home'),
     path('about/', views.about, name='about'),
-    path('research/', views.research, name='research'),
     path('contact/', views.contact, name='contact'),
     path('video/<str:filename>', views.stream_video, name='stream_video'),
     path('robotics/kancha/', views.kancha, name='kancha'),

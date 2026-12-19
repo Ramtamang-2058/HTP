@@ -11,19 +11,18 @@
 - 1995: Nepal's first commercial computer-card manufacturer.
 - 17 May 2006: Nepal's first supercomputer, a sixteen-node OpenMosix/OSCAR cluster.
 - Today: Kancha, a voice-controlled InMoov humanoid robot running version 6 of its upgrade, and an AI wheeled robot.
-- Open roles: robotics and AI research, business strategy and partnerships, research student workspace, prototype-to-paper track.
+- Open roles: robotics and AI research, business strategy and partnerships, research student workspace.
 - Visits: Nepal's first open lab museum — Kancha, AI robots, Devanagari computing and the supercomputer archive.
 - Languages: mixed Nepali/English default; full English version under /en/.
 - Contact: info@hightechpioneer.com.np, +977-1-4770284.
-- Lab map: https://maps.app.goo.gl/BYCDyJBQGcKWnS626.
+- Lab map: https://maps.app.goo.gl/6NWvJ6m27zNd4JTdA.
 
 ## Pages
 
 - [Home](https://hightechpioneer.com.np/): company overview, current robots, workshop stories.
 - [Kancha](https://hightechpioneer.com.np/robotics/kancha/): how the humanoid robot hears, reasons, sees and moves.
 - [History & People](https://hightechpioneer.com.np/about/): founder biography, full timeline and team.
-- [Research](https://hightechpioneer.com.np/research/): verifiable papers and notes by team members.
-- [Open roles & workspace](https://hightechpioneer.com.np/opportunities/): IT research, business strategy, student ideas, paper guidance and funding readiness.
+- [Open roles & workspace](https://hightechpioneer.com.np/opportunities/): IT research, business strategy, student ideas and funding readiness.
 - [Contact](https://hightechpioneer.com.np/contact/): address, phones, email, visits and internships.
 - [Kancha media](https://hightechpioneer.com.np/share/kancha-media/): video and build photos.
 - [English edition](https://hightechpioneer.com.np/en/): complete English version of the site.

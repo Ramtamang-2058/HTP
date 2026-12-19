@@ -19,11 +19,6 @@ class PageSmokeTests(TestCase):
         self.assertContains(response, 'Muni Bahadur Sakya')
         self.assertContains(response, 'ICT Pioneer Award')
 
-    def test_research_lists_publications(self):
-        response = self.client.get(reverse('research'))
-        self.assertEqual(response.status_code, 200)
-        self.assertContains(response, 'Segment Anything but Farms')
-
     def test_contact_page(self):
         response = self.client.get(reverse('contact'))
         self.assertEqual(response.status_code, 200)
@@ -35,7 +30,7 @@ class PageSmokeTests(TestCase):
         self.assertContains(response, 'Kancha')
 
     def test_pages_have_self_canonical_and_og_url(self):
-        for name in ['home', 'about', 'research', 'contact', 'kancha']:
+        for name in ['home', 'about', 'contact', 'kancha']:
             url = reverse(name)
             response = self.client.get(url)
             self.assertContains(response, f'<link rel="canonical" href="https://hightechpioneer.com.np{url}">')
@@ -44,7 +39,7 @@ class PageSmokeTests(TestCase):
     def test_structured_data_is_valid_json(self):
         import json
         import re
-        for name in ['home', 'about', 'research', 'contact', 'kancha']:
+        for name in ['home', 'about', 'contact', 'kancha']:
             html = self.client.get(reverse(name)).content.decode()
             blocks = re.findall(r'<script type="application/ld\+json">(.*?)</script>', html, re.S)
             self.assertTrue(blocks, name)

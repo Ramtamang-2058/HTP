@@ -6,7 +6,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE_URL = "https://hightechpioneer.com.np"
-MAP_URL = "https://maps.app.goo.gl/BYCDyJBQGcKWnS626"
+MAP_URL = "https://maps.app.goo.gl/6NWvJ6m27zNd4JTdA"
 SITE_NAME = "High Tech Pioneer Nepal"
 DEFAULT_DESCRIPTION = "Nepal's first commercial computer hardware company, established 1984 in Kathmandu. First Devanagari computer, first supercomputer, and today Kancha, an AI humanoid robot."
 LAST_MODIFIED = "2026-12-15T00:00:00Z"
@@ -18,7 +18,6 @@ NAV = [
     ("Home", ""),
     ("Kancha", "robotics/kancha/"),
     ("History & People", "about/"),
-    ("Research", "research/"),
     ("Open Roles", "opportunities/"),
     ("Contact", "contact/"),
 ]
@@ -200,27 +199,6 @@ TEAM = [
     },
 ]
 
-PUBLICATIONS = [
-    {
-        "title": "Segment Anything but Farms: Comparing Segmentation Paradigms for Rural UAV Captured Ultra-High-Resolution Imagery",
-        "authors": "Snehalraj Chugh, Dharmendra Singh Chaudhary, Subash Sigdel, Shubham Thapa, Lalit BC, Nishan Ghimire, Bipendra Basnyat, Nirmalya Roy",
-        "venue": "WACV 2026 Workshop on Geospatial Computer Vision (GeoCV)",
-        "date": "2026-02-01",
-        "abstract": "Evaluates promptable segmentation paradigms — including the Segment Anything Model family — against fine-tuned baselines on ultra-high-resolution UAV imagery of rural farmland, where small objects, heavy class imbalance and massive image sizes break assumptions designed for natural photos.",
-        "tags": ["Computer Vision", "Segmentation", "SAM", "UAV Imagery", "Remote Sensing"],
-        "url": "https://openaccess.thecvf.com/content/WACV2026W/GeoCV/papers/Chugh_Segment_Anything_but_Farms_Comparing_Segmentation_Paradigms_for_Rural_UAV_WACVW_2026_paper.pdf",
-    },
-    {
-        "title": "Classification in Machine Learning",
-        "authors": "Subash Sigdel",
-        "venue": "Independent research note",
-        "date": "2022-04-05",
-        "abstract": "A technical overview of classification — learning a function that maps feature sets to predefined class labels — surveying core algorithms and evaluation practice for pattern-recognition tasks.",
-        "tags": ["Machine Learning", "Classification"],
-        "url": "https://subashsigdel.com.np/Re/research.html",
-    },
-]
-
 FAQ = [
     (
         "When was High Tech Pioneer founded?",
@@ -349,16 +327,8 @@ OPPORTUNITIES = [
         "title": "Research student workspace",
         "tag": "Open workspace · Students",
         "ne": "विद्यार्थी अनुसन्धान कार्यक्षेत्र",
-        "copy": "Bring your own idea — even a rough one. We give you a bench, a mentor, access to the robot builds and a path from experiment to paper.",
+        "copy": "Bring your own idea — even a rough one. We give you a bench, a mentor and access to the robot builds.",
         "skills": "Computer vision · ML · Speech · Embedded systems · Human-robot interaction",
-        "link": "research/",
-    },
-    {
-        "title": "Prototype-to-paper track",
-        "tag": "Open call · Students & professionals",
-        "ne": "प्रोटोटाइपदेखि पेपरसम्म",
-        "copy": "Students and working professionals can build together here. We help shape the question, design the experiment, write the paper and prepare the idea for funding conversations.",
-        "skills": "Experiment design · Datasets · Writing · Review · Funding readiness",
         "link": "#workspace",
     },
 ]
@@ -366,17 +336,15 @@ OPPORTUNITIES = [
 WORKSPACE_STEPS = [
     ("01", "Bring the idea", "A one-page note is enough: the problem, who it helps, what you want to build and what you already know. IT knowledge is welcome; curiosity and discipline matter more."),
     ("02", "Build at the bench", "Work with the lab team on a real prototype. Use the robots, the workshop and our parts — and learn the hardware as well as the model."),
-    ("03", "Publish the work", "We guide the research path: question, baseline, experiment, dataset, figures, draft, internal review and submission to a journal or conference."),
-    ("04", "Grow together", "Find collaborators, present to partners and shape a funding-ready plan. The goal is work that can continue here in Nepal, not a one-off demo."),
+    ("03", "Grow together", "Find collaborators, present to partners and shape a funding-ready plan. The goal is work that can continue here in Nepal, not a one-off demo."),
 ]
 
 OPPORTUNITY_FAQ = [
     ("Who can join High Tech Pioneer?", "Students, researchers, engineers, designers and business-minded builders. Open roles and workspace places are agreed by conversation — send a short note about who you are and what you want to build."),
     ("Do I need IT knowledge?", "For robotics, AI and research workspace roles, working knowledge of Python, computer vision, machine learning or embedded systems helps. For strategy and partnership roles, research writing and funding understanding matter more."),
-    ("Can I bring my own research idea?", "Yes. The research student workspace exists for ideas brought in by students and professionals. Bring a rough proposal; we help turn it into an experiment and a paper."),
-    ("Will you help publish a paper?", "Yes. We guide experiment design, datasets, figures, writing, review and submission. Authorship follows the actual contribution of each person."),
+    ("Can I bring my own research idea?", "Yes. The research student workspace exists for ideas brought in by students and professionals. Bring a rough proposal; we help turn it into an experiment."),
     ("Is funding guaranteed?", "No. We help make an idea funding-ready — clear problem, prototype, evidence and team — and introduce it to partners. Funding depends on the reviewers and programs involved."),
-    ("Can professionals work with the lab?", "Yes. Working professionals, independent builders and small teams are welcome to collaborate on projects that can also become publishable work."),
+    ("Can professionals work with the lab?", "Yes. Working professionals, independent builders and small teams are welcome to collaborate on projects at the lab."),
     ("Can I visit the museum?", f"Yes. For the first time in Nepal, we are opening the lab to everyone: Kancha, the AI wheeled robot, the Devanagari computer story, the supercomputer archive and working hardware from four decades. Call or email before you come. Directions: {MAP_URL}."),
 ]
 
@@ -533,22 +501,6 @@ def founder_schema() -> dict:
             "https://www.linkedin.com/in/muni-sakya-6a530574/",
         ],
     }
-
-
-def publication_schema() -> dict:
-    items = []
-    for index, pub in enumerate(PUBLICATIONS, start=1):
-        item = {
-            "@type": "ScholarlyArticle",
-            "headline": pub["title"],
-            "author": [{"@type": "Person", "name": name.strip()} for name in pub["authors"].split(",")],
-            "datePublished": pub["date"],
-            "publisher": {"@type": "Organization", "name": pub["venue"]},
-            "abstract": pub["abstract"],
-            "url": pub["url"],
-        }
-        items.append({"@type": "ListItem", "position": index, "item": item})
-    return {"@context": "https://schema.org", "@type": "ItemList", "@id": f"{absolute('research/')}#publications", "itemListElement": items}
 
 
 def breadcrumb_schema(items: list[tuple[str, str | None]]) -> dict:
@@ -730,7 +682,6 @@ def render_page(
     <div><h2 class="footer-heading">Site</h2><ul>
       <li><a href="{e(href(depth, f"{nav_prefix}robotics/kancha/"))}">Kancha humanoid robot</a></li>
       <li><a href="{e(href(depth, f"{nav_prefix}about/"))}">History &amp; people</a></li>
-      <li><a href="{e(href(depth, f"{nav_prefix}research/"))}">Research</a></li>
       <li><a href="{e(href(depth, f"{nav_prefix}opportunities/"))}">Open roles &amp; workspace</a></li>
       <li><a href="{e(href(depth, f"{nav_prefix}contact/"))}">Contact &amp; visits</a></li>
     </ul></div>
@@ -790,7 +741,7 @@ def museum_section(depth: int, language: str, prefix: str = "") -> str:
         for path, title, caption in MUSEUM_ITEMS
     )
     return f'''<section class="section section-alt" id="museum"><div class="shell">
-<header class="section-head"><span class="section-index">06</span><p class="kicker"><span class="kicker-dot"></span>{e(tx(language, "नेपालको पहिलो खुला प्रयोगशाला संग्रहालय", "Nepal's first open lab museum"))}</p>
+<header class="section-head"><span class="section-index">05</span><p class="kicker"><span class="kicker-dot"></span>{e(tx(language, "नेपालको पहिलो खुला प्रयोगशाला संग्रहालय", "Nepal's first open lab museum"))}</p>
 <h2>{e(tx(language, "सबैलाई हेर्न, बुझ्न र बनाउन आउनुहोस्।", "Everyone is welcome to look, learn and build."))}</h2>
 <p class="lede">{e(tx(language, "पहिलो पटक नेपालमा, हामी प्रयोगशाला सबैका लागि खोल्दैछौँ — कान्छा, AI रोबोट, देवनागरी कम्प्युटर, सुपरकम्प्युटर र चालीस वर्षका उपकरणहरू एउटै ठाउँमा।", "For the first time in Nepal, we are opening the lab to everyone — Kancha, the AI wheeled robot, the Devanagari computer story, the supercomputer archive and working hardware from four decades."))}</p></header>
 <div class="museum-grid">{items}</div>
@@ -813,7 +764,6 @@ def workspace_section(language: str) -> str:
     titles = [
         tx(language, "विचार ल्याउनुहोस्", "Bring the idea"),
         tx(language, "बेन्चमा बनाउनुहोस्", "Build at the bench"),
-        tx(language, "काम प्रकाशित गर्नुहोस्", "Publish the work"),
         tx(language, "सँगै बढ्नुहोस्", "Grow together"),
     ]
     steps = "".join(
@@ -822,8 +772,8 @@ def workspace_section(language: str) -> str:
     )
     return f'''<section class="section section-alt" id="workspace"><div class="shell">
 <header class="section-head"><span class="section-index">02</span><p class="kicker"><span class="kicker-dot"></span>{e(tx(language, "विद्यार्थी र पेशेवरका लागि खुला कार्यक्षेत्र", "Open workspace for students & professionals"))}</p>
-<h2>{e(tx(language, "तपाईँको विचार — हाम्रो बेन्च, सल्लाह र प्रकाशनको बाटो।", "Your idea — our bench, mentors and a path to publication."))}</h2>
-<p class="lede">{e(tx(language, "हामी पहिलो पटक नेपालमा विद्यार्थी, अनुसन्धानकर्ता र पेशेवरहरूलाई एउटै कार्यक्षेत्रमा आमन्त्रित गर्दैछौँ। तपाईँको विचारलाई प्रोटोटाइप, पेपर र कोषको लागि तयार योजनामा बदल्न मद्दत गर्छौँ।", "For the first time in Nepal, we are inviting students, researchers and professionals into one open workspace. We help turn an idea into a prototype, a paper and a funding-ready plan."))}</p></header>
+<h2>{e(tx(language, "तपाईँको विचार — हाम्रो बेन्च र सल्लाह।", "Your idea — our bench and mentors."))}</h2>
+<p class="lede">{e(tx(language, "हामी पहिलो पटक नेपालमा विद्यार्थी, अनुसन्धानकर्ता र पेशेवरहरूलाई एउटै कार्यक्षेत्रमा आमन्त्रित गर्दैछौँ। तपाईँको विचारलाई प्रोटोटाइप र कोषको लागि तयार योजनामा बदल्न मद्दत गर्छौँ।", "For the first time in Nepal, we are inviting students, researchers and professionals into one open workspace. We help turn an idea into a prototype and a funding-ready plan."))}</p></header>
 <ol class="workspace-steps">{steps}</ol>
 </div></section>'''
 
@@ -844,19 +794,6 @@ def story_cards(depth: int) -> str:
 <div class="stories" data-stories>{''.join(cards)}</div>
 <button class="stories-arrow" type="button" data-scroll="1" aria-label="Scroll stories forward">→</button>
 </div>'''
-
-
-def pub_items(depth: int, publications: list[dict], full: bool = False) -> str:
-    items = []
-    for pub in publications:
-        year = pub["date"][:4]
-        title = f'<a href="{e(pub["url"])}" rel="noopener">{e(pub["title"])}</a>'
-        abstract = f'<p class="pub-abstract">{e(pub["abstract"])}</p>' if full else ""
-        tags = ""
-        if full and pub.get("tags"):
-            tags = '<p class="pub-tags">' + "".join(f'<span>{e(tag)}</span>' for tag in pub["tags"]) + "</p>"
-        items.append(f'<li class="pub"><p class="pub-venue">{e(pub["venue"])} · {e(year)}</p><h2 class="pub-title">{title}</h2><p class="pub-authors">{e(pub["authors"])}</p>{abstract}{tags}</li>')
-    return "".join(items)
 
 
 def home_content(depth: int, language: str = "ne", prefix: str = "") -> str:
@@ -917,11 +854,6 @@ def home_content(depth: int, language: str = "ne", prefix: str = "") -> str:
 <p>That instinct is unchanged. The tools are better now — 3D printers, embedded GPUs, open models — but the method is the same: build it here, make it work, write down what we learn.</p>
 <a class="text-link" href="{e(href(depth, f"{prefix}about/"))}">Read the full timeline <span aria-hidden="true">→</span></a>
 </div></div></section>
-<section class="section section-alt" id="latest-research"><div class="shell">
-{section_head("Research", "Published by our people.", index="03")}
-<ul class="pub-list">{pub_items(depth, PUBLICATIONS[:2])}</ul>
-<a class="text-link" href="{e(href(depth, f"{prefix}research/"))}">All publications <span aria-hidden="true">→</span></a>
-</div></section>
 {museum_section(depth, language, prefix)}
 {cta(depth, tx(language, "खुला भूमिकाहरू", "Open roles"), tx(language, "सँगै बनाऔँ।", "Build with us."), tx(language, "अनुसन्धान, रणनीति र विद्यार्थी कार्यक्षेत्र — सबैका लागि ढोका खुला छ।", "Research, strategy and a student workspace — the door is open to everyone."), href(depth, f"{prefix}opportunities/"), tx(language, "अवसरहरू हेर्नुहोस्", "See open roles"))}
 '''
@@ -969,23 +901,6 @@ def about_content(depth: int, language: str = "ne", prefix: str = "") -> str:
 <div class="team-grid">{''.join(team)}</div>
 </div></section>
 {cta(depth, tx(language, "१९८४ देखि", "Since 1984"), tx(language, "प्रयोगशाला आउनुहोस्।", "Visit the lab."), tx(language, "दिल्लीबजार, काठमाडौँ। विद्यार्थी, इन्जिनियर र अनुसन्धानकर्ताहरू सबै स्वागत छन्।", "Dillibazar, Kathmandu. Students, engineers and researchers welcome."), href(depth, f"{prefix}contact/"), tx(language, "सम्पर्क गर्नुहोस्", "Get in touch"))}
-'''
-
-
-def research_content(depth: int, language: str = "ne", prefix: str = "") -> str:
-    return f'''<section class="page-head"><div class="shell"><p class="kicker"><span class="kicker-dot"></span>{e(tx(language, "अनुसन्धान", "Research"))}</p><h1>{e(tx(language, "हामी के प्रकाशित गर्छौँ।", "What we publish."))}</h1>
-<p class="lede">{e(tx(language, "हाम्रो टोलीका कागजात र नोटहरू। हामी सार्वजनिक रूपमा प्रमाणित काम मात्र सूचीबद्ध गर्छौँ — सम्मेलन कार्यवाही वा खुला पहुँचका कागजातहरू।", "Selected papers and notes by our team members. We only list work with a public, verifiable record — conference proceedings or openly accessible documents."))}</p></div></section>
-{answer_panel("Our research in brief", [
-    ("What we list", "Open, verifiable papers and notes authored by people who work at the High Tech Pioneer lab."),
-    ("Topics", "Computer vision, segmentation, UAV imagery, machine learning and robotics."),
-    ("Attribution", "Papers belong to their named authors and collaborators; High Tech Pioneer is a hardware lab."),
-])}
-<section class="section"><div class="shell">
-<ul class="pub-list pub-list-full">{pub_items(depth, PUBLICATIONS, full=True)}</ul>
-<aside class="collab-note"><p class="card-label">Note on authorship</p><h2>Open work, named people.</h2><p>These publications belong to their individual authors; several were written in collaboration with universities and research institutes rather than under the company's name. High Tech Pioneer is, at heart, a hardware lab — we list this work because it is open, verifiable, and carried by people who build here.</p></aside>
-</div></section>
-{workspace_section(language)}
-{cta(depth, tx(language, "खुला कार्यक्षेत्र", "Open workspace"), tx(language, "तपाईँको विचार ल्याउनुहोस्।", "Bring your idea."), tx(language, "विद्यार्थी र पेशेवरहरूका लागि अनुसन्धान, प्रकाशन र वृद्धिको बाटो खुला छ।", "Research, publication and growth paths are open to students and professionals."), href(depth, f"{prefix}opportunities/"), tx(language, "अवसरहरू हेर्नुहोस्", "See opportunities"))}
 '''
 
 
@@ -1092,7 +1007,7 @@ def not_found_content(depth: int, language: str = "ne", prefix: str = "") -> str
 <h1>{e(tx(language, "यो पृष्ठ छैन।", "That page doesn't exist."))}</h1>
 <p class="lede">{e(tx(language, "तपाईँले खोजेको मेसिन सारिएको, नाम बदलिएको वा अझै बेन्चमै हुन सक्छ।", "The machine you're looking for may have been moved, renamed or still be on the workbench."))}</p>
 <div class="actions"><a class="button" href="{e(href(depth, prefix))}">{e(tx(language, "घर जानुहोस्", "Go home"))}</a><a class="button button-ghost" href="{e(href(depth, f"{prefix}robotics/kancha/"))}">{e(tx(language, "कान्छालाई भेट्नुहोस्", "Meet Kancha"))}</a></div>
-<ul class="not-found-links"><li><a href="{e(href(depth, f"{prefix}about/"))}">{e(tx(language, "इतिहास र मानिसहरू", "History &amp; people"))}</a></li><li><a href="{e(href(depth, f"{prefix}research/"))}">{e(tx(language, "अनुसन्धान", "Research"))}</a></li><li><a href="{e(href(depth, f"{prefix}opportunities/"))}">{e(tx(language, "अवसरहरू", "Opportunities"))}</a></li><li><a href="{e(href(depth, f"{prefix}contact/"))}">{e(tx(language, "सम्पर्क", "Contact"))}</a></li></ul>
+<ul class="not-found-links"><li><a href="{e(href(depth, f"{prefix}about/"))}">{e(tx(language, "इतिहास र मानिसहरू", "History &amp; people"))}</a></li><li><a href="{e(href(depth, f"{prefix}opportunities/"))}">{e(tx(language, "अवसरहरू", "Opportunities"))}</a></li><li><a href="{e(href(depth, f"{prefix}contact/"))}">{e(tx(language, "सम्पर्क", "Contact"))}</a></li></ul>
 </div></section>
 '''
 
@@ -1123,7 +1038,7 @@ def opportunities_content(depth: int, language: str = "ne", prefix: str = "") ->
 def sitemap() -> str:
     pages = [
         ("", "1.0"), ("robotics/kancha/", "0.9"), ("about/", "0.8"),
-        ("research/", "0.7"), ("opportunities/", "0.7"), ("contact/", "0.6"),
+        ("opportunities/", "0.7"), ("contact/", "0.6"),
         ("share/kancha-media/", "0.5"),
     ]
     entries = []
@@ -1162,7 +1077,7 @@ def llms_txt() -> str:
         "- 1995: Nepal's first commercial computer-card manufacturer.",
         "- 17 May 2006: Nepal's first supercomputer, a sixteen-node OpenMosix/OSCAR cluster.",
         "- Today: Kancha, a voice-controlled InMoov humanoid robot running version 6 of its upgrade, and an AI wheeled robot.",
-        "- Open roles: robotics and AI research, business strategy and partnerships, research student workspace, prototype-to-paper track.",
+        "- Open roles: robotics and AI research, business strategy and partnerships, research student workspace.",
         "- Visits: Nepal's first open lab museum — Kancha, AI robots, Devanagari computing and the supercomputer archive.",
         "- Languages: mixed Nepali/English default; full English version under /en/.",
         f"- Contact: info@hightechpioneer.com.np, +977-1-4770284.",
@@ -1173,8 +1088,7 @@ def llms_txt() -> str:
         f"- [Home]({absolute()}): company overview, current robots, workshop stories.",
         f"- [Kancha]({absolute('robotics/kancha/')}): how the humanoid robot hears, reasons, sees and moves.",
         f"- [History & People]({absolute('about/')}): founder biography, full timeline and team.",
-        f"- [Research]({absolute('research/')}): verifiable papers and notes by team members.",
-        f"- [Open roles & workspace]({absolute('opportunities/')}): IT research, business strategy, student ideas, paper guidance and funding readiness.",
+        f"- [Open roles & workspace]({absolute('opportunities/')}): IT research, business strategy, student ideas and funding readiness.",
         f"- [Contact]({absolute('contact/')}): address, phones, email, visits and internships.",
         f"- [Kancha media]({absolute('share/kancha-media/')}): video and build photos.",
         f"- [English edition]({absolute('en/')}): complete English version of the site.",
@@ -1192,9 +1106,6 @@ def llms_full_txt() -> str:
     lines.extend(["", "## Team", ""])
     for person in TEAM:
         lines.append(f"- {person['name']} — {person['role']}: {person['bio']}")
-    lines.extend(["", "## Publications", ""])
-    for pub in PUBLICATIONS:
-        lines.append(f"- {pub['title']} ({pub['venue']}, {pub['date']}). Authors: {pub['authors']}. {pub['url']}")
     lines.extend(["", "## Open roles & workspace", ""])
     for item in OPPORTUNITIES:
         lines.append(f"- {item['title']}: {item['copy']} Skills: {item['skills']}")
@@ -1297,31 +1208,6 @@ def build() -> None:
         ),
         breadcrumbs=[("Home", ""), ("History & People", None)],
     ))
-    write("research/index.html", render_page(
-        path="research/",
-        title="Research Papers — Robotics, Vision & AI · High Tech Pioneer Nepal",
-        description="Robotics, computer vision and machine learning papers by High Tech Pioneer team members, published with universities and institutes. Open work from Nepal.",
-        content=research_content(1),
-        depth=1,
-        current="research/",
-        og_title="Research by the High Tech Pioneer team",
-        og_description="Robotics, computer vision and machine learning papers from people who build at the High Tech Pioneer lab in Kathmandu.",
-        og_image="img/opt/labnote_encoder_calibration_1400.jpg",
-        og_image_alt="Hand-written lab notes deriving radius values from encoder readings",
-        extra_head=ld(publication_schema()),
-        body_class="page-research",
-        language_href=href(1, "en/research/"),
-        page_schema={
-            **webpage_schema(
-                "CollectionPage", "research/", "Research Papers — High Tech Pioneer Nepal",
-                "Robotics, computer vision and machine learning papers by High Tech Pioneer team members, published with universities and institutes.",
-                "img/opt/labnote_encoder_calibration_1400.jpg",
-                about={"@id": ORG_ID},
-            ),
-            "mainEntity": {"@id": f"{absolute('research/')}#publications"},
-        },
-        breadcrumbs=[("Home", ""), ("Research", None)],
-    ))
     write("contact/index.html", render_page(
         path="contact/",
         title="Contact & Lab Visits — High Tech Pioneer, Dillibazar, Kathmandu",
@@ -1390,12 +1276,12 @@ def build() -> None:
     write("opportunities/index.html", render_page(
         path="opportunities/",
         title="Open Roles & Research Workspace — High Tech Pioneer Nepal",
-        description="Open robotics and AI research roles, business strategy partnerships, a research student workspace, paper guidance and funding-ready project support in Kathmandu.",
+        description="Open robotics and AI research roles, business strategy partnerships, a research student workspace and funding-ready project support in Kathmandu.",
         content=opportunities_content(1),
         depth=1,
         current="opportunities/",
         og_title="Open roles, research workspace and museum visits — High Tech Pioneer",
-        og_description="Students, researchers and professionals can bring ideas to the lab, build prototypes, publish papers and prepare for funding.",
+        og_description="Students, researchers and professionals can bring ideas to the lab, build prototypes and prepare for funding.",
         og_image="img/opt/hand_assembling_1400.jpg",
         og_image_alt="Robot hand assembly on the workbench at the High Tech Pioneer lab",
         extra_head=ld(faq_schema(OPPORTUNITY_FAQ, path="opportunities/")),
@@ -1404,7 +1290,7 @@ def build() -> None:
         page_schema={
             **webpage_schema(
                 "WebPage", "opportunities/", "Open Roles & Research Workspace — High Tech Pioneer",
-                "Open robotics and AI research roles, business strategy partnerships, a research student workspace, paper guidance and funding-ready project support in Kathmandu.",
+                "Open robotics and AI research roles, business strategy partnerships, a research student workspace and funding-ready project support in Kathmandu.",
                 "img/opt/hand_assembling_1400.jpg",
                 about={"@id": ORG_ID},
             ),
@@ -1448,32 +1334,16 @@ def build() -> None:
         ld(founder_schema()),
     )
     write_english_page(
-        "research/", "Research Papers — Robotics, Vision & AI · High Tech Pioneer Nepal",
-        "Robotics, computer vision and machine learning papers by High Tech Pioneer team members, published with universities and institutes. Open work from Nepal.",
-        research_content(2, "en", "en/"), 2, "research/",
-        "Research by the High Tech Pioneer team",
-        "Robotics, computer vision and machine learning papers from people who build at the High Tech Pioneer lab in Kathmandu.",
-        "img/opt/labnote_encoder_calibration_1400.jpg",
-        "Hand-written lab notes deriving radius values from encoder readings",
-        "page-research",
-        {
-            **webpage_schema("CollectionPage", "en/research/", "Research Papers — High Tech Pioneer Nepal", "Robotics, computer vision and machine learning papers by High Tech Pioneer team members, published with universities and institutes.", "img/opt/labnote_encoder_calibration_1400.jpg", about={"@id": ORG_ID}, language="en"),
-            "mainEntity": {"@id": f"{absolute('en/research/')}#publications"},
-        },
-        [("Home", ""), ("Research", None)],
-        ld(publication_schema()),
-    )
-    write_english_page(
         "opportunities/", "Open Roles & Research Workspace — High Tech Pioneer Nepal",
-        "Open robotics and AI research roles, business strategy partnerships, a research student workspace, paper guidance and funding-ready project support in Kathmandu.",
+        "Open robotics and AI research roles, business strategy partnerships, a research student workspace and funding-ready project support in Kathmandu.",
         opportunities_content(2, "en", "en/"), 2, "opportunities/",
         "Open roles, research workspace and museum visits — High Tech Pioneer",
-        "Students, researchers and professionals can bring ideas to the lab, build prototypes, publish papers and prepare for funding.",
+        "Students, researchers and professionals can bring ideas to the lab, build prototypes and prepare for funding.",
         "img/opt/hand_assembling_1400.jpg",
         "Robot hand assembly on the workbench at the High Tech Pioneer lab",
         "page-opportunities",
         {
-            **webpage_schema("WebPage", "en/opportunities/", "Open Roles & Research Workspace — High Tech Pioneer", "Open robotics and AI research roles, business strategy partnerships, a research student workspace, paper guidance and funding-ready project support in Kathmandu.", "img/opt/hand_assembling_1400.jpg", about={"@id": ORG_ID}, language="en"),
+            **webpage_schema("WebPage", "en/opportunities/", "Open Roles & Research Workspace — High Tech Pioneer", "Open robotics and AI research roles, business strategy partnerships, a research student workspace and funding-ready project support in Kathmandu.", "img/opt/hand_assembling_1400.jpg", about={"@id": ORG_ID}, language="en"),
             "mainEntity": {"@id": f"{absolute('en/opportunities/')}#faq"},
         },
         [("Home", ""), ("Open Roles", None)],
